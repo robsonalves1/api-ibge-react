@@ -1,0 +1,51 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 16px;
+}
+
+h1 {
+    margin-bottom: 24px;
+    color: #1d3557;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #1d3557;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #457b9d;
+}
+
+#ul-estados {
+    list-style: none;
+    margin-top: 24px;
+    width: 100%;
+    max-width: 400px;
+}
+
+#ul-estados a {
+    display:block;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
