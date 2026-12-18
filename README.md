@@ -4,6 +4,16 @@ Aplicação front-end em React (com Vite) que consome a API de Localidades do IB
 
 Este projeto é a versão React de uma aplicação feita originalmente com HTML, CSS e JavaScript puro. O visual e o comportamento são os mesmos; mudou a forma de construir a tela: em vez de manipular o DOM manualmente, o React redesenha a lista automaticamente quando o estado muda.
 
+## Deploy
+
+A aplicação está publicada na Vercel e pode ser acessada aqui:
+
+**🔗 [api-ibge-react-henna.vercel.app](https://api-ibge-react-henna.vercel.app/)**
+
+[![Deploy com Vercel](https://img.shields.io/badge/Vercel-Deploy-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://api-ibge-react-henna.vercel.app/)
+
+---
+
 ## Visão geral
 
 - Ao abrir a página, o usuário vê um título e um botão.
